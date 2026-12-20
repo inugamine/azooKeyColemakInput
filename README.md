@@ -10,3 +10,4 @@
 4. azooKey の「設定」タブの「キーボードの入力方式」に移動し、以下の設定に変更します。
 - 日本語キーボードの種類: colemak_ja
 - 英語キーボードの種類: colemak_en
+![image](image/azooKeyColemak配列キーボード設定.jpg)
