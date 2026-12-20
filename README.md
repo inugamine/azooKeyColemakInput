@@ -1,5 +1,5 @@
-1. iPhone / iPad でファイルをダウンロードするなり AirDrop で飛ばすなりして取り込みます。
-2. File アプリで開くと右上あたりに azooKey で開くためのボタンが表示されるのでタップします。
+1. iPhone / iPad でファイルをダウンロードするなり AirDrop で飛ばすなりして colemak.json を取り込みます。
+2. Files アプリで開くと右上あたりに azooKey で開くためのボタンが表示されるのでタップします。
 3. 合計で6つのキーボードが読み込まれるのですべて保存します。
 - Colemak 日本語 (colemak_ja)
 - Colemak 日本語⇧ (colemak_ja_shift)
