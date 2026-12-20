@@ -7,7 +7,7 @@
 - Colemak 英語 (colemak_en)
 - Colemak 英語⇧ (colemak_en_shift)
 - Colemak 英語⇪ (colemak_en_caps)
-4. azooKey の「設定」タブの「キーボードの入力方式」に移動し、以下の設定に変更します。
+4. azooKey の「設定」タブの「キーボードの種類を設定する」に移動し、以下の設定に変更します。
 - 日本語キーボードの種類: colemak_ja
 - 英語キーボードの種類: colemak_en
 ![image](image/azooKeyColemak配列キーボード設定.jpg)
