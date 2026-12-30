@@ -13,7 +13,7 @@
 - 日本語キーボードの種類: colemak_ja
 - 英語キーボードの種類: colemak_en
 
-![image](image/azooKeyColemak配列キーボード設定.jpeg)
+![image](image/azooKeyColemak配列キーボード設定.jpg)
 
 # 注意点
 
